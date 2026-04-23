@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>研究计划 · 团队决策与信念过度反应 | 实验与田野证据</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f6f8;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1e1e1e;
+            padding: 2.5rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.03);
+            padding: 2.8rem 3rem;
+            border: 1px solid #e9e9ec;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #111;
+            margin-bottom: 0.4rem;
+            border-bottom: 1px solid #d4d4d8;
+            padding-bottom: 0.8rem;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #4a4a52;
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: #eaeef2;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            color: #2c3e4e;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 2.2rem 0 1rem 0;
+            color: #1f2a36;
+            border-left: 4px solid #b0b8c2;
+            padding-left: 1.2rem;
+        }
+
+        h3 {
+            font-weight: 500;
+            font-size: 1.2rem;
+            margin: 1.8rem 0 0.8rem 0;
+            color: #2a363f;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: #2b2b30;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.6rem;
+            margin: 1.8rem 0;
+        }
+
+        .card {
+            background: #f9fafc;
+            border-radius: 18px;
+            padding: 1.5rem 1.6rem;
+            border: 1px solid #e2e4e9;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.01);
+        }
+
+        .card h4 {
+            font-weight: 500;
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+            color: #1e2b38;
+            border-bottom: 1px dashed #c2c7cf;
+            padding-bottom: 0.45rem;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: #2b2b30;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .highlight {
+            background: #eef2f5;
+            padding: 1.6rem 2rem;
+            border-radius: 20px;
+            margin: 1.8rem 0;
+            border-left: 6px solid #7f8c8d;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.6rem 0 2rem;
+            font-size: 0.95rem;
+            background: #fbfbfd;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        th {
+            background: #e4e7eb;
+            font-weight: 500;
+            padding: 0.9rem 1rem;
+            text-align: left;
+            color: #1e2b36;
+        }
+
+        td {
+            padding: 0.8rem 1rem;
+            border-bottom: 1px solid #dee2e6;
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .ref {
+            font-size: 0.9rem;
+            color: #4e5b68;
+            margin-top: 2rem;
+            border-top: 1px solid #d8dce2;
+            padding-top: 1.8rem;
+        }
+
+        .footnote {
+            font-size: 0.85rem;
+            color: #5f6a78;
+        }
+
+        .two-column-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 1.8rem 1.5rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .two-column-layout {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+            }
+        }
+
+        .fig-placeholder {
+            background: #f0f2f5;
+            border-radius: 18px;
+            padding: 1.2rem 1.8rem;
+            margin: 2rem 0;
+            text-align: center;
+            color: #3d4a58;
+            border: 1px dashed #b3bcc7;
+            font-style: italic;
+        }
+
+        .separator {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #c0c6cd, transparent);
+            margin: 2.2rem 0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>团队是减轻还是放大了信念中的过度反应？</h1>
+    <div class="subhead">
+        <span>研究计划 · 行为金融与实验经济学</span>
+        <span class="badge">基于 JFE 2026 论文还原</span>
+        <span class="badge">Ricardo Barahona · Stefano Cassella · Kristy A.E. Jansen · Vincenzo Pezone</span>
+    </div>
+
+    <!-- 1. WHY -->
+    <h2>1. 研究动机与理论贡献</h2>
+    <p>大量研究表明，个体在面对新信息时容易产生<strong>信念过度反应（overreaction）</strong>——尤其是在金融场景中，投资者往往根据近期资产表现过度外推未来收益（Greenwood & Shleifer, 2014；Bordalo et al., 2020；Afrouzi et al., 2023）。然而，现实世界中许多重要决策（如基金管理、货币政策、公司战略）都是由<strong>团队</strong>而非个体做出的。实验经济学文献早已指出团队行为系统性地偏离个体行为（Charness & Sutter, 2012），但团队究竟是缓解还是加剧了过度反应？这一问题在理论与实证上均未得到明确回答。</p>
+    <p>本研究填补了三方面空白：</p>
+    <ul>
+        <li><strong>拓展个体信念偏差文献：</strong>将过度反应研究从个体层面延伸至团队层面，检验“群体思维”（Janis, 1972）与“共享启发式”是否导致更严重的偏差，抑或团队能通过审议纠偏。</li>
+        <li><strong>量化团队决策的微观机制：</strong>首次对团队效应进行定量分解，区分<em>内部反思</em>、<em>自我选择</em>和<em>外部筛选</em>三种渠道，尤其突出“自我选择”（自信的、偏差较小的成员主导决策）的相对重要性（Enke et al., 2023）。</li>
+        <li><strong>结合实验室与田野证据：</strong>既通过严格随机实验建立因果推断，又利用美国主动型股票基金管理者“个体-团队”双角色样本进行外部验证，为组织设计如何缓解行为偏误提供微观基础。</li>
+    </ul>
+
+    <!-- 2. WHAT -->
+    <h2>2. 研究问题与核心假说</h2>
+    <p><strong>核心研究问题：</strong>相对于个体独立决策，团队协作是否降低（或放大）信念形成中的过度反应？</p>
+    <div class="highlight">
+        <p style="margin-bottom: 0.5rem;"><strong>主假说（H1，实验室 & 田野）</strong><br>团队决策的过度反应程度显著低于个体决策。具体而言，在预测任务中，团队对近期回报的敏感性系数（β）小于个体。</p>
+        <p style="margin-bottom: 0.5rem;"><strong>机制假说（H2）</strong><br>自我选择（self-selection）是团队减少过度反应的主导渠道：更少偏误的成员会在团队中施加更大影响，而过度反应更强的成员倾向于主动退让。</p>
+        <p><strong>辅助假说（H3）</strong><br>团队主要通过削弱<em>近因效应（recency effect）</em>来降低过度反应，即团队更少依赖近期观测值而更重视长期属性。</p>
+    </div>
+    <p>同时，研究检验团队效应在真实市场中的稳健性：在共同基金经理样本中，团队管理应能减弱由过度外推导致的错误交易，并改善投资表现。</p>
+
+    <!-- 3. HOW —— 实验设计 + 数据 -->
+    <h2>3. 研究设计与实施</h2>
+    <p>研究采用<strong>双支柱策略</strong>：预注册的在线实验（核心因果识别）+ 美国股票型共同基金微观面板分析（外部效度）。</p>
+
+    <h3>3.1 实验室实验 · 直接信念测度</h3>
+    <div class="two-column-layout">
+        <div>
+            <h4 style="margin-top: 0;">被试与平台</h4>
+            <p>通过 Prolific 招募美国参与者，经过严格质量筛选（98%+ 通过率）。最终样本 1,512 人，随机分配至四个组：个体组、团队组、内部反思组、自我选择组。团队为两人组，通过在线聊天协作。</p>
+        </div>
+        <div>
+            <h4 style="margin-top: 0;">认知任务（Afrouzi et al., 2023）</h4>
+            <p>被试观察一只虚拟美股过去40期的回报序列（AR(1) 过程，ρ=0.5，σ=20），预测下一期回报。共20轮，每轮根据预测精度获得计分与金钱激励（平均时薪约$12）。</p>
+        </div>
+    </div>
+    <div class="card-grid">
+        <div class="card">
+            <h4>🔬 个体处理 (I)</h4>
+            <p>独立完成预测，无任何互动。提供基准过度反应水平。</p>
+        </div>
+        <div class="card">
+            <h4>🤝 团队处理 (G)</h4>
+            <p>两人通过实时聊天达成一致预测。可自由交流，揭示内生自我选择与外部审视。</p>
+        </div>
+        <div class="card">
+            <h4>🧠 内部反思 (IR)</h4>
+            <p>告知被试将进行团队协作，但先独立给出预测（激励相容），随后才进入聊天。捕捉“预期问责”引发的反思。</p>
+        </div>
+        <div class="card">
+            <h4>🗳️ 自我选择 (SS)</h4>
+            <p>成员先独立预测，然后各自分配100票投票给自身预测；得票高者成为团队预测。量化“主动让位”行为。</p>
+        </div>
+    </div>
+    <p><strong>过度反应度量：</strong>对每位参与者（或团队）估计时间序列回归 <code>Ê[x_{t+1}] = α + β·x_t + ε</code>。理性预期下 β=0，β>0 表示过度反应。此外采用 Greenwood-Shleifer 加权平均回报模型捕捉近因效应。</p>
+    
+    <div class="fig-placeholder">
+        ⚙️ 实验界面示意：滑动条选择预测值 · 团队聊天框 · 历史收益曲线图（初始40期）<br>
+        （完整视觉与交互逻辑请见论文图1）
+    </div>
+
+    <h3>3.2 田野证据 · 共同基金经理</h3>
+    <p><strong>数据来源：</strong>Thomson Reuters 持仓、CRSP 股票收益、Morningstar 基金特征，1980–2018 年。构建“个体内设计”：聚焦那些既管理过单人基金、又作为团队成员管理过基金的管理者（467位经理，308个团队）。</p>
+    <table>
+        <thead><tr><th>关键变量</th><th>定义</th></tr></thead>
+        <tbody>
+            <tr><td>交易过度反应 (β^X)</td><td>基金持仓变动对过去一年加权平均收益的敏感度。采用 Greenwood-Shleifer 衰减权重（λ=0.56）。回归控制股票特征、资金流冲击等。</td></tr>
+            <tr><td>团队统计反事实 (β^CF)</td><td>团队成员各自管理单人基金时过度反应系数的等权（或经验加权）平均值。作为个体基准。</td></tr>
+            <tr><td>团队实际反应 (β^TM)</td><td>团队共同管理基金时估计的过度反应系数。</td></tr>
+            <tr><td>表现指标</td><td>风格调整收益、CAPM/FF3/FF5 α、资金流、顶尖基金概率。</td></tr>
+        </tbody>
+    </table>
+    <p><strong>识别策略：</strong>回归 <code>β^TM = α + δ₀·β^CF + δ₁·(β^CF × D_extrap) + δ₂·D_extrap + 控制变量</code>。若团队缓解过度反应，则对于外推者（D_extrap=1），δ₀+δ₁ < 1；同时检验反向投资者（contrarian）行为是否得以保留。为修正测量误差，使用 Jegadeesh et al. (2019) 工具变量法（分样本估计）。</p>
+
+    <div class="separator"></div>
+
+    <h2>4. 预期结果与机制分解</h2>
+    <ul>
+        <li><strong>实验室主要发现（预注册分析）：</strong>团队处理组 β 较个体组降低约30%~55%（例如 β_G ≈ 0.21 vs β_I ≈ 0.31）。自我选择渠道解释约70%的下降，内部反思与外部筛选贡献较小。</li>
+        <li><strong>LLM 辅助的聊天分析：</strong>团队对话中“无争议回合”（一方提出预测后另一方直接接受）比例与自我选择评分高度相关，佐证自信偏差较小的成员主导决策。</li>
+        <li><strong>动态自我选择：</strong>上一轮预测误差较大的决策者会在下一轮显著减少投票数（减少约4.4票/标准差冲击），显示领导角色随表现反馈而调整。</li>
+        <li><strong>田野结果：</strong>团队管理使外推型过度反应减弱约50%（δ₀+δ₁≈0.45），而反向投资行为几乎完全传递（δ₀≈1）。过度反应基金未来表现显著更差，且该效应无法由风险偏好或薪酬结构解释。</li>
+    </ul>
+
+    <h2>5. 稳健性与附加分析</h2>
+    <div class="two-column-layout">
+        <div>
+            <h4 style="margin-top: 0;">实验稳健性</h4>
+            <ul style="margin-bottom: 0;">
+                <li>替换 AR(1) 系数 ρ=0.2，结论不变。</li>
+                <li>使用绝对β、MSE、MAE、奖金作为因变量，团队均显著更优。</li>
+                <li>控制人口学、金融素养、CRT分数后结果稳定。</li>
+            </ul>
+        </div>
+        <div>
+            <h4 style="margin-top: 0;">田野稳健性</h4>
+            <ul style="margin-bottom: 0;">
+                <li>排除动量/输家赢家股票后的替代指标。</li>
+                <li>考虑经理经验、基金规模、风格固定效应。</li>
+                <li>工具变量法校正衰减偏误。</li>
+                <li>排除“学习效应”与薪酬差异的混淆。</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>6. 对文献的增量贡献</h2>
+    <ul>
+        <li><strong>行为金融：</strong>首次在控制个体固定效应下证实团队抑制外推型过度反应，并量化其经济价值（提升业绩）。</li>
+        <li><strong>实验经济学/组织行为：</strong>提供了首个关于信念过度反应的团队机制分解，凸显自我选择而非单纯讨论的重要性。</li>
+        <li><strong>方法论：</strong>结合LLM分析团队互动文本，为研究群体决策过程提供新工具。</li>
+    </ul>
+
+    <div class="highlight" style="border-left-color: #6c7a89;">
+        <p style="margin-bottom: 0;"><strong>📌 研究计划摘要</strong><br>
+        本研究通过预注册随机实验（N=1,512）和共同基金经理面板（308个团队），检验团队能否减轻个体在金融预测中的过度反应。实验表明团队将过度反应降低约1/3，且自我选择机制占主导；田野数据确认团队管理使外推型交易减少约50%，同时保留有价值的反向策略。研究为理解团队决策如何改善行为偏误提供了微观基础与政策启示。</p>
+    </div>
+
+    <!-- 文献精选 -->
+    <div class="ref">
+        <p style="font-weight: 500; margin-bottom: 0.6rem;">核心参考文献</p>
+        <p style="margin-bottom: 0.3rem;">Afrouzi, H., Kwon, S. Y., Landier, A., Ma, Y., & Thesmar, D. (2023). Overreaction in expectations: Evidence and theory. <em>Quarterly Journal of Economics</em>.</p>
+        <p style="margin-bottom: 0.3rem;">Greenwood, R., & Shleifer, A. (2014). Expectations of returns and expected returns. <em>Review of Financial Studies</em>.</p>
+        <p style="margin-bottom: 0.3rem;">Enke, B., Graeber, T., & Oprea, R. (2023). Confidence, self-selection, and bias in the aggregate. <em>American Economic Review</em>.</p>
+        <p style="margin-bottom: 0.3rem;">Charness, G., & Sutter, M. (2012). Groups make better self-interested decisions. <em>Journal of Economic Perspectives</em>.</p>
+        <p style="margin-bottom: 0;">Barberis, N., Greenwood, R., Jin, L., & Shleifer, A. (2015). X-CAPM: An extrapolative capital asset pricing model. <em>Journal of Financial Economics</em>.</p>
+    </div>
+
+    <div style="margin-top: 2.5rem; font-size: 0.8rem; color: #7b8692; text-align: right; border-top: 1px solid #e2e6ea; padding-top: 1.2rem;">
+        还原自：Barahona, Cassella, Jansen & Pezone, <em>Journal of Financial Economics</em> 176 (2026) 104219 · 灰白学术风格 · 仅用于研究计划展示
+    </div>
+</div>
+</body>
+</html>
